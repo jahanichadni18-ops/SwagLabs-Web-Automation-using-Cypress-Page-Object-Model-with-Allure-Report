@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","19884","Verift that Sort by Price Successfully","","Mon Aug 11 21:37:18 BDT 2025","passed","Mon Aug 11 21:37:38 BDT 2025","","Open Swag_Labs_url End to End","",""
+"","21639","Verify that add three product successfully","","Mon Aug 11 21:37:38 BDT 2025","passed","Mon Aug 11 21:38:00 BDT 2025","","Open Swag_Labs_url End to End","",""
+"","10874","Verify that Login Successfully","","Mon Aug 11 21:36:48 BDT 2025","passed","Mon Aug 11 21:36:59 BDT 2025","","Open Swag_Labs_url End to End","",""
+"","19747","Verift that Sort by Name Successfully","","Mon Aug 11 21:36:59 BDT 2025","passed","Mon Aug 11 21:37:18 BDT 2025","","Open Swag_Labs_url End to End","",""
+"","16518","Verify Logout successfully","","Mon Aug 11 21:39:08 BDT 2025","passed","Mon Aug 11 21:39:25 BDT 2025","","Open Swag_Labs_url End to End","",""
+"","41585","Verify that Proceed to successful checkout","","Mon Aug 11 21:38:26 BDT 2025","passed","Mon Aug 11 21:39:08 BDT 2025","","Open Swag_Labs_url End to End","",""
+"","26286","Verify that remove 2nd product from cart successfully","","Mon Aug 11 21:38:00 BDT 2025","passed","Mon Aug 11 21:38:26 BDT 2025","","Open Swag_Labs_url End to End","",""
